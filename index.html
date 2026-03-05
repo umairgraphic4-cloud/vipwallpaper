@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VIP Wallpaper & Studio</title>
+
+<!-- Fonts & Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Raleway:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- SEO Meta Tags -->
+<meta name="description" content="VIP Wallpaper & Studio - Premium wallpapers, professional fitting, and nationwide delivery in Pakistan. Transform your walls into art!">
+<meta name="keywords" content="Wallpaper, Wall Decor, Interior Design, Pakistan, VIP Wallpaper, Wall Art">
+<meta name="author" content="VIP Wallpaper & Studio">
+<meta name="robots" content="index, follow">
+
+<!-- Open Graph / Social Sharing -->
+<meta property="og:title" content="VIP Wallpaper & Studio">
+<meta property="og:description" content="Transform your walls with premium wallpaper and professional fitting.">
+<meta property="og:image" content="https://image2url.com/r2/default/images/1772683305227-50d38593-f3aa-472f-9ee2-64de57e1d5ef.png">
+<meta property="og:url" content="https://yourwebsite.com">
+<meta property="og:type" content="website">
+
+<style>
+:root{
+--ink:#0e0e0e;
+--cream:#faf8f3;
+--gold:#c9a84c;
+--gold2:#f5e0a0;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Raleway',sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden;}
+h1,h2,h3{font-family:'Playfair Display',serif}
+section{padding:100px 60px}
+
+/* NAV */
+nav{position:fixed;top:0;width:100%;background:#fff;display:flex;justify-content:space-between;align-items:center;padding:20px 60px;box-shadow:0 5px 30px rgba(0,0,0,.05);z-index:100;}
+nav h2{font-size:20px}
+nav button{background:var(--ink);color:var(--gold);border:none;padding:10px 25px;font-weight:700;cursor:pointer;}
+
+/* HERO */
+#hero{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:linear-gradient(to bottom,#111,#222);color:white;padding:0 20px;}
+#hero h1{font-size:60px;margin-bottom:20px;}
+#hero p{opacity:.7;max-width:600px;}
+
+/* HERO IMAGE GRID */
+.hero-images{margin-top:40px;display:grid;grid-template-columns:repeat(2,1fr);gap:20px;max-width:620px;}
+.hero-images img{width:300px;height:300px;object-fit:cover;border-radius:20px;animation:popup 1s ease;box-shadow:0 20px 50px rgba(0,0,0,.5);transition:all .35s ease;}
+.hero-images img:hover{transform:scale(1.08);box-shadow:0 0 25px rgba(201,168,76,.8);border:2px solid transparent;background:linear-gradient(white, white) padding-box,linear-gradient(135deg,#c9a84c,#f5e0a0,#c9a84c) border-box;}
+@keyframes popup{0%{transform:scale(.5);opacity:0;}100%{transform:scale(1);opacity:1;}}
+
+/* PRODUCTS */
+#products{text-align:center;background:var(--cream);}
+.products-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:60px;}
+.prod-box{background:white;overflow:hidden;transition:all .4s cubic-bezier(.16,1,.3,1);border:1.5px solid rgba(201,168,76,.35);cursor:pointer;}
+.prod-box:hover{transform:scale(1.07);border:2px solid transparent;background:linear-gradient(white, white) padding-box,linear-gradient(135deg,#c9a84c,#f5e0a0,#c9a84c) border-box;box-shadow:0 50px 120px rgba(201,168,76,.25);z-index:10;}
+.prod-box img{width:100%;height:250px;object-fit:cover;}
+.prod-body{padding:30px;}
+.prod-price{font-size:40px;font-weight:900;margin:10px 0;}
+.prod-desc{font-size:14px;color:#555;margin-bottom:20px;line-height:1.6;}
+.prod-btn{width:100%;padding:12px;background:var(--gold);border:none;font-weight:700;cursor:pointer;}
+
+/* FOOTER */
+footer{background:#111;color:white;text-align:center;padding:40px;margin-top:100px;}
+
+/* RESPONSIVE */
+@media(max-width:1200px){.products-grid{grid-template-columns:1fr 1fr;}.hero-images{grid-template-columns:1fr;}.hero-images img{width:100%;height:250px;}.prod-box img{height:220px;}.prod-price{font-size:35px;}}
+@media(max-width:900px){.products-grid{grid-template-columns:1fr;}.hero-images{grid-template-columns:1fr;}.hero-images img{width:100%;height:200px;}.prod-price{font-size:32px;}.prod-body{padding:20px;}#hero h1{font-size:38px;}}
+
+/* TALLY FORM IFRAME */
+.tally-iframe{width:100%;height:800px;border:none;margin-top:50px;border-radius:20px;box-shadow:0 20px 50px rgba(0,0,0,.2);}
+
+/* CONTACT US BUBBLE & ICONS */
+.contact-us-bubble{position:fixed;bottom:20px;right:20px;display:flex;flex-direction:column;align-items:center;gap:10px;z-index:999;}
+.contact-bubble{display:flex;align-items:center;gap:8px;background:#25D366;color:white;padding:8px 12px;border-radius:30px;font-weight:bold;box-shadow:0 5px 15px rgba(0,0,0,0.3);cursor:pointer;font-size:14px;}
+.contact-bubble i{font-size:18px;}
+.contact-us-bubble a{width:50px;height:50px;display:flex;align-items:center;justify-content:center;border-radius:50%;color:white;font-size:22px;box-shadow:0 8px 20px rgba(0,0,0,.25);text-decoration:none;transition:transform .3s;}
+.contact-us-bubble a:hover{transform:scale(1.1);}
+.contact-us-bubble .facebook{background:#1877F2;}
+.contact-us-bubble .whatsapp{background:#25D366;}
+</style>
+</head>
+
+<body>
+<nav>
+<h2>VIP Wallpaper & Studio</h2>
+<a href="#tally-form"><button>GET QUOTE NOW</button></a>
+</nav>
+
+<section id="hero">
+<h1>Transform Your Walls Into Art</h1>
+<p>Premium wallpapers with nationwide delivery and professional fitting services.</p>
+
+<div class="hero-images">
+<img src="https://image2url.com/r2/default/images/1772683305227-50d38593-f3aa-472f-9ee2-64de57e1d5ef.png" alt="Premium wallpaper design">
+<img src="https://image2url.com/r2/default/images/1772684957551-83651d07-5921-48a5-8223-ae01ad28ea7a.png" alt="Living room wallpaper sample">
+<img src="https://image2url.com/r2/default/images/1772685184653-48b9986f-8800-4e73-a957-04749b5b7891.png" alt="Bedroom wall design">
+<img src="https://image2url.com/r2/default/images/1772685229179-851b86ec-48f6-40f0-85df-003592e708a1.png" alt="Decorative wall wallpaper">
+</div>
+</section>
+
+<section id="products">
+<h2>Our Wallpaper Packages</h2>
+<div class="products-grid">
+
+<div class="prod-box">
+<img src="https://image2url.com/r2/default/images/1772691023414-7416cba8-0ecf-4bdb-a74c-c8b93015a49b.jpg" alt="Rs 35 wallpaper">
+<div class="prod-body">
+<h3>Wallpaper</h3>
+<div class="prod-price">Rs 35</div>
+<div>/ sq ft</div>
+<p class="prod-desc">
+Premium wallpaper delivered anywhere in Pakistan. High quality, washable and durable material.
+</p>
+<a href="#tally-form"><button class="prod-btn">GET QUOTE NOW</button></a>
+</div>
+</div>
+
+<div class="prod-box">
+<img src="https://image2url.com/r2/default/images/1772690794311-ba059e59-61c6-4718-917a-32636cda1eec.png" alt="Rs 45 wallpaper with fitting">
+<div class="prod-body">
+<h3>Wallpaper With Fitting</h3>
+<div class="prod-price">Rs 45</div>
+<div>/ sq ft</div>
+<p class="prod-desc">
+Complete wallpaper supply & professional installation. Available in Sialkot and Faisalabad.
+</p>
+<a href="#tally-form"><button class="prod-btn">GET QUOTE NOW</button></a>
+</div>
+</div>
+
+<div class="prod-box">
+<img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?w=800" alt="Wallpaper catalog designs">
+<div class="prod-body">
+<h3>Wallpaper Catalog</h3>
+<div class="prod-price" style="font-size:28px;">Custom Quote</div>
+<p class="prod-desc">
+Explore our premium 500+ wallpaper designs including imported and 3D collections.
+</p>
+<a href="#tally-form"><button class="prod-btn">GET QUOTE NOW</button></a>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="tally-form">
+<iframe class="tally-iframe" src="https://tally.so/r/EkPpY2" title="VIP Wallpaper Enquiry Form"></iframe>
+</section>
+
+<footer>
+© 2026 VIP Wallpaper & Studio — Premium Interior Solutions
+</footer>
+
+<!-- Contact Us Bubble & Icons -->
+<div class="contact-us-bubble">
+<div class="contact-bubble"><i class="fab fa-whatsapp"></i> <strong>Contact Us</strong></div>
+<a class="facebook" href="https://www.facebook.com/share/1HeZjuUcMp/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+<a class="whatsapp" href="https://wa.me/923280406768" target="_blank"><i class="fab fa-whatsapp"></i></a>
+</div>
+</body>
+</html>
+    
+  </body>
+  
+</html>
